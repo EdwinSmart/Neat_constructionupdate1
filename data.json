@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Hollow Pots",
+      "category": "hollow-pots",
+      "image": "hollowpot1.jpeg",
+      "description": "Lightweight and durable hollow pots for construction",
+      "specs": ["Dimensions: 400x200x200mm", "Weight: 8kg", "Compressive Strength: 3.5 N/mm²", "Material: Lightweight Concrete"]
+    },
+    {
+      "id": 2,
+      "name": "Standard Hollow Pots",
+      "category": "hollow-pots",
+      "image": "hollowpot2.jpeg",
+      "description": "Cost-effective hollow pots for residential construction",
+      "specs": ["Dimensions: 350x200x200mm", "Weight: 6.5kg", "Compressive Strength: 3.0 N/mm²", "Material: Lightweight Concrete"]
+    },
+    {
+      "id": 3,
+      "name": "Heavy Duty Hollow Blocks",
+      "category": "hollow-blocks",
+      "image": "hollowpot3.jpeg",
+      "description": "Strong hollow blocks for commercial applications",
+      "specs": ["Dimensions: 450x225x225mm", "Weight: 12kg", "Compressive Strength: 4.5 N/mm²", "Material: Lightweight Concrete"]
+    },
+    {
+      "id": 4,
+      "name": "Standard Hollow Blocks",
+      "category": "hollow-blocks",
+      "image": "hollowblock1.jpeg",
+      "description": "Reliable hollow blocks for general construction",
+      "specs": ["Dimensions: 400x200x200mm", "Weight: 10kg", "Compressive Strength: 4.0 N/mm²", "Material: Lightweight Concrete"]
+    },
+    {
+      "id": 5,
+      "name": "Premium Solid Blocks",
+      "category": "solid-blocks",
+      "image": "hollowblock2.jpeg",
+      "description": "Maximum strength solid blocks for demanding projects",
+      "specs": ["Dimensions: 450x225x225mm", "Weight: 18kg", "Compressive Strength: 6.0 N/mm²", "Material: Solid Concrete"]
+    },
+    {
+      "id": 6,
+      "name": "Standard Solid Blocks",
+      "category": "solid-blocks",
+      "image": "hollowblock3.jpeg",
+      "description": "Reliable solid blocks for structural applications",
+      "specs": ["Dimensions: 400x200x200mm", "Weight: 15kg", "Compressive Strength: 5.5 N/mm²", "Material: Solid Concrete"]
+    }
+  ]
+}

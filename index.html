@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neat Construction - Manufacturers of quality lightweight concrete hollow pots, hollow blocks and solid blocks">
+    <meta name="keywords" content="construction, concrete blocks, hollow pots, building materials, Nairobi">
+    <meta name="author" content="Neat Construction">
+    <title>Neat Construction - Quality Lightweight Concrete Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="logo.png" alt="Neat Construction" class="logo">
+                    <div class="company-info">
+                        <h1 class="company-name">Neat Construction</h1>
+                        <p class="company-tagline">Quality Materials</p>
+                    </div>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- Navigation -->
+                <nav class="nav" id="navMenu">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                    <a href="#about" class="nav-link" data-page="about">About Us</a>
+                    <a href="#products" class="nav-link" data-page="products">Products</a>
+                    <a href="#gallery" class="nav-link" data-page="gallery">Gallery</a>
+                    <a href="#projects" class="nav-link" data-page="projects">Projects</a>
+                    <a href="#pricing" class="nav-link" data-page="pricing">Pricing</a> 
+                    <a href="#contact" class="nav-link" data-page="contact">Get In Touch</a>
+                </nav>
+                <div class="header-contact">
+                    <a href="tel:+254738999923" class="phone-btn">
+                        <i class="fas fa-phone"></i> +254 738 999 923
+                    </a>
+                </div>
+
+            </div>
+        </div> 
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active" data-page="home">
+            <!-- Hero Carousel -->
+            <section class="hero-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-slides" id="carouselSlides">
+                        <div class="carousel-slide" style="background-image: url('hero1.jpg')">
+                            <div class="carousel-overlay"></div>
+                            <div class="carousel-content">
+                                <h2>Premium Hollow Pots</h2>
+                                <p>Lightweight, durable, and affordable concrete solutions</p>
+                                <button class="btn btn-primary" onclick="navigateTo('products')">View Products</button>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" style="background-image: url('hero2.jpg')">
+                            <div class="carousel-overlay"></div>
+                            <div class="carousel-content">
+                                <h2>Hollow Blocks</h2>
+                                <p>Strong, reliable blocks for construction projects</p>
+                                <button class="btn btn-primary" onclick="navigateTo('products')">Explore Now</button>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" style="background-image: url('hero3.jpg')">
+                            <div class="carousel-overlay"></div>
+                            <div class="carousel-content">
+                                <h2>Solid Blocks</h2>
+                                <p>Maximum strength for demanding applications</p>
+                                <button class="btn btn-primary" onclick="navigateTo('products')">Learn More</button>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" style="background-image: url('hero4.jpeg')">
+                            <div class="carousel-overlay"></div>
+                            <div class="carousel-content">
+                                <h2>Building Excellence</h2>
+                                <p>We use the latest technology and expertise to make products of highest quality</p>
+                                <button class="btn btn-primary" onclick="navigateTo('contact')">Get Quote</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <button class="carousel-btn prev" id="prevBtn" onclick="previousSlide()">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next" id="nextBtn" onclick="nextSlide()">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Dots -->
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Years of Excellence</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Skilled Workforce</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section class="featured-products">
+                <div class="container">
+                    <h2 class="section-title">Featured Products</h2>
+                    <div class="products-grid" id="featuredProducts"></div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <h2>Ready to Get Started?</h2>
+                    <p>Contact us today for a free consultation and quote</p>
+                    <button class="btn btn-light" onclick="navigateTo('contact')">Contact Us</button>
+                </div>
+            </section>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="about" class="page" data-page="about">
+            <div class="page-header">
+                <h1>About Us</h1>
+                <p>Learn about our company and values</p>
+            </div>
+
+            <div class="container">
+                <!-- Company Story -->
+                <section class="about-section">
+                    <h2>Our Story</h2>
+                    <p>Neat Construction has been a leading manufacturer of quality lightweight concrete products for over 10 years. We are committed to providing the best construction materials at competitive prices.</p>
+                    <p>Our state-of-the-art facilities and experienced team ensure that every product meets the highest quality standards.</p>
+                </section>
+
+                <!-- Core Values -->
+                <section class="about-section">
+                    <h2>Our Core Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Quality</h3>
+                            <p>We maintain the highest standards in all our products</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-handshake"></i>
+                            <h3>Integrity</h3>
+                            <p>We conduct business with honesty and transparency</p>
+                        </div>
+                        <div class="value-card">
+                            <i class="fas fa-rocket"></i>
+                            <h3>Innovation</h3>
+                            <p>We continuously improve our processes and products</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Products Page -->
+        <section id="products" class="page" data-page="products">
+            <div class="page-header">
+                <h1>Our Products</h1>
+                <p>Explore our range of quality construction materials</p>
+            </div>
+
+            <div class="container">
+                <div class="products-filters">
+                    <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+                    <button class="filter-btn" onclick="filterProducts('hollow-pots')">Hollow Pots</button>
+                    <button class="filter-btn" onclick="filterProducts('hollow-blocks')">Hollow Blocks</button>
+                    <button class="filter-btn" onclick="filterProducts('solid-blocks')">Solid Blocks</button>
+                </div>
+
+                <div class="products-grid" id="productsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Gallery Page -->
+        <section id="gallery" class="page" data-page="gallery">
+            <div class="page-header">
+                <h1> Our Gallery</h1>
+                <p>View our products and projects</p>
+            </div>
+
+            <div class="container">
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- Projects Page -->
+        <section id="projects" class="page" data-page="projects">
+            <div class="page-header">
+                <h1>Our Construction Projects</h1>
+                <p>Showcase of our completed and ongoing projects</p>
+            </div>
+
+            <div class="container">
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Pricing Page -->
+        <section id="pricing" class="page" data-page="pricing">
+            <div class="page-header">
+                <h1>Our Pricing</h1>
+                <p>Competitive pricing for all your construction material needs</p>
+            </div>
+
+            <div class="container">
+                <div class="pricing-gallery">
+                    <div class="pricing-card">
+                        <img src="pricing-sample.webp" alt="Price List" class="pricing-image">
+                        <h3>Price List</h3>
+                        <p>Complete pricing for all products</p>
+                    </div>
+                </div>
+
+                <section class="cta-section">
+                    <h2>Need Custom Pricing?</h2>
+                    <p>Contact us for bulk orders, custom quotes, and special pricing arrangements</p>
+                    <button class="btn btn-primary" onclick="navigateTo('contact')">Get In Touch</button>
+                </section>
+            </div>
+        </section>
+
+        <!-- Get In Touch Page -->
+        <section id="contact" class="page" data-page="contact">
+            <div class="page-header">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you</p>
+            </div>
+
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <h2>Send us a Message</h2>
+                        <form id="contactForm" onsubmit="handleContactForm(event)">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <h2>Contact Information</h2>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+254738999923">+254 738 999 923</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:info@neatconstruction.com">info@neatconstruction.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Nairobi, Kenya</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="social-links">
+                            <h4>Follow Us</h4>
+                            <div class="social-icons">
+                                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" title="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" title="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" title="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="https://wa.me/254738999923" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" onclick="navigateTo('home')">Home</a></li>
+                        <li><a href="#about" onclick="navigateTo('about')">About Us</a></li>
+                        <li><a href="#products" onclick="navigateTo('products')">Products</a></li>
+                        <li><a href="#gallery" onclick="navigateTo('gallery')">Gallery</a></li>
+                        <li><a href="#projects" onclick="navigateTo('projects')">Projects</a></li>
+                        <li><a href="#pricing" onclick="navigateTo('pricing')">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products" onclick="navigateTo('products')">Hollow Pots</a></li>
+                        <li><a href="#products" onclick="navigateTo('products')">Hollow Blocks</a></li>
+                        <li><a href="#products" onclick="navigateTo('products')">Solid Blocks</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+254738999923">+254 738 999 923</a></li>
+                        <li><a href="mailto:info@neatconstruction.com">info@neatconstruction.com</a></li>
+                        <li>Nairobi, Kenya</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Neat Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.json"></script>
+    <script src="script.js"></script>
+</body>
+</html>
